@@ -1,4 +1,4 @@
-Este repositório contém uma coleção de pequenos projetos desenvolvidos em Python. Eles foram criados com o objetivo de praticar lógica de programação, uso de bibliotecas e automações simples.
+Este repositório contém uma coleção de pequenos projetos desenvolvidos em Python. Eles foram criados a partir dos meus estudos baseados no curso em vídeo de Python ministrado pelo Gustavo Guanabara com o objetivo de praticar lógica de programação, uso de bibliotecas e automações simples. Aqui, compartilho alguns dos + de 100 exerícios seguindo as aulas do curso.
 
 ## 📁 Projetos incluídos
 
